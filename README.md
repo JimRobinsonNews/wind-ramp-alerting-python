@@ -234,3 +234,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+---
+
+## Contact Jim for upgraded weather
+
+This project uses Meteomatics weather data. If you want upgraded, commercial-grade weather for your own product or operations, reach out to Jim directly: [Jim Robinson on the Meteomatics experts page](https://www.meteomatics.com/en/experts/jim-robinson/?utm_source=github&utm_medium=readme&utm_campaign=wind-ramp-alerting-python&utm_content=contact-jim). On that page, click **Expert Call** to get in touch.
